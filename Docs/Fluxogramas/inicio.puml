@@ -1,0 +1,21 @@
+@startuml
+start
+:Abrir sistema;
+:
+
+if (Are credentials valid?) then (yes)
+  :Authenticate user session;
+  :Redirect to user dashboard;
+  :Display welcome notification;
+else (no)
+  :Display error message;
+  :Increment failed login counter;
+  if (Failed attempts > 3?) then (yes)
+    :Lock account temporarily;
+  else (no)
+    :Prompt user to retry;
+  endif
+endif
+
+stop
+@enduml
