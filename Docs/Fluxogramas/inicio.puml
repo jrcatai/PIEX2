@@ -1,15 +1,15 @@
-@startuml
+@startuml Inicio
 start
 :Abrir sistema;
-:
+:Hoje;
 
-if (Are credentials valid?) then (yes)
+if (Trabalho?) then (yes)
   :Authenticate user session;
   :Redirect to user dashboard;
   :Display welcome notification;
-else (no)
-  :Display error message;
-  :Increment failed login counter;
+else (Não)
+  :Folga;
+  :;
   if (Failed attempts > 3?) then (yes)
     :Lock account temporarily;
   else (no)
