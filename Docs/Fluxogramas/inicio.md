@@ -19,5 +19,24 @@ K --> L[Registrar saída] --> M(mostrar)
 M --> N(horas trabalhadas)
 M --> O(Saldo do dia)
 M --> P(Saldo do Mẽs)
+```
+
+## Tela Histórico
+
+```mermaid
+flowchart TB
+
+
+```
+
+## Tela Configuração
+
+```mermaid
+
+```
+
+## Fluxo de telas
+
+```mermaid
 
 ```
