@@ -1,11 +1,23 @@
+# Fluxo de Trabalho
+
+## Tela principal
+
 ```mermaid
 
 flowchart TB
 
-A[Abrir sistemat] -->B[Hoje]
+A[Abrir sistema] --> B(Dia e horário atual)
 
-B{Choose Path}
-B -->|Option 1| C[Path 1]
-B -->|Option 2| D[Path 2]
+B --> C{Dia de trabalho?}
+C -->|Não| D[Folga] --> E(Mostrar saldo do mês)
+
+C -->|Sim| F[Registrar entrada] --> G(mostrar estimativa de saída)
+G --> H[Registrar intervalo] --> I(mostrar estimativa de saída)
+I --> J[Registrar volta intervalo] --> K(mostrar estimativa de saída)
+K --> L[Registrar saída] --> M(mostrar)
+
+M --> N(horas trabalhadas)
+M --> O(Saldo do dia)
+M --> P(Saldo do Mẽs)
 
 ```
