@@ -25,7 +25,10 @@ M --> P(Saldo do Mẽs)
 
 ```mermaid
 flowchart TB
-
+A[Mês atual] -> B[Escolher ano] --> C[Escolher mês] --> D[Visualizar] --> E{Editar}
+E -->  F[Editar]
+E --> F[]
+D --> G[]
 
 ```
 
