@@ -25,21 +25,26 @@ M --> P(Saldo do Mẽs)
 
 ```mermaid
 flowchart TB
-A[Mês atual] -> B[Escolher ano] --> C[Escolher mês] --> D[Visualizar] --> E{Editar}
-E -->  F[Editar]
-E --> F[]
-D --> G[]
-
+A[Mês atual] --> B[Escolher ano] --> C[Escolher mês] --> D(Visualizar) --> E[Editar]
+E -->  F[Escolher dia] --> G{Folga?}
+G --> |Sim|H[Recalcular mês] --> D
+G --> |Não|I[Recalcular dia] --> J[Recalcular mês] --> D
 ```
+
+
 
 ## Tela Configuração
 
 ```mermaid
-
+flowchart TB
+C1[Jornada] --> C2[Duração intervalo] --> C3[Dias folga]
 ```
 
 ## Fluxo de telas
 
 ```mermaid
-
+flowchart TB
+A{Tela inicial} --> B[Jornada] 
+A --> C[Histórico]
+A --> D[Configuração]
 ```
