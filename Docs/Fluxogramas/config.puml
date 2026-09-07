@@ -1,0 +1,7 @@
+@startuml Configuração
+start
+:Jornada;
+:Duração intervalo;
+:Dias folga;
+stop
+@enduml
