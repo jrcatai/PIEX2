@@ -1,0 +1,34 @@
+@startuml Historico
+start
+
+:Mês atual;
+
+repeat
+  :Visualizar relatório;
+  :Escolher dia;
+  :Visualizar detalhes do dia;
+  :Editar;
+
+  if (Tipo de dia?) then (Trabalho)
+    if (Há registro?) then (Sim)
+      :Mostrar registros;
+      :Escolher qual editar;
+      ' As opções de edição direcionam para as etapas correspondentes do fluxo
+    else (Não)
+      :Registrar entrada;
+      :Entrada intervalo;
+      :Volta intervalo;
+      :Registrar saída;
+      :Recalcular dia;
+      :Recalcular mês;
+    endif
+  else (Folga)
+    :Folga;
+    :Recalcular dia;
+    :Recalcular mês;
+  endif
+
+repeat while (Voltar ao relatório?) is (Sim)
+
+stop
+@enduml
