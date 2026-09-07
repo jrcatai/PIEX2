@@ -1,19 +1,30 @@
-@startuml Inicio
+@startuml Tela_inicial
 start
-:Abrir sistema;
-:Hoje;
 
-if (Trabalho?) then (yes)
-  :Authenticate user session;
-  :Redirect to user dashboard;
-  :Display welcome notification;
+:Abrir sistema;
+:Dia e horário atual;
+
+if (Há registro?) then (Sim)
+  if (A saída foi registrada?) then (Sim)
+    :Mostrar saldo do dia;
+  else (Não)
+    :Identificar registro a ser preenchido;
+    :Atualizar estimativa;
+    :Mostrar saldo do dia;
+  endif
 else (Não)
-  :Folga;
-  :;
-  if (Failed attempts > 3?) then (yes)
-    :Lock account temporarily;
-  else (no)
-    :Prompt user to retry;
+  if (Dia de trabalho?) then (Não)
+    :Folga;
+    :Mostrar saldo do mês;
+  else (Sim)
+    :Registrar entrada;
+    :Mostrar estimativa de saída;
+    :Registrar intervalo;
+    :Mostrar estimativa de saída;
+    :Registrar volta intervalo;
+    :Mostrar estimativa de saída;
+    :Registrar saída;
+    :Mostrar saldo do dia;
   endif
 endif
 
