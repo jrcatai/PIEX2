@@ -1,0 +1,16 @@
+@startuml Fluxo_telas
+start
+
+:Tela inicial;
+
+switch (Escolher opção)
+case ()
+    :Registro;
+case ()
+    :Histórico;
+case ()
+    :Configuração;
+endswitch
+
+stop
+@enduml
