@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
+   sodipodi:docname="wireframes.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.88372615"
+     inkscape:cx="404.53708"
+     inkscape:cy="179.91999"
+     inkscape:window-width="1280"
+     inkscape:window-height="741"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <linearGradient
+       id="swatch8"
+       inkscape:swatch="solid">
+      <stop
+         style="stop-color:#fa0000;stop-opacity:1;"
+         offset="0"
+         id="stop8" />
+    </linearGradient>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-dasharray:none;stroke-opacity:1"
+       id="rect1"
+       width="160"
+       height="80"
+       x="25"
+       y="8.9818544" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.64444px;font-family:'Courier New';-inkscape-font-specification:'Courier New, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:none;stroke:#000000;stroke-width:0.499999;stroke-dasharray:none;stroke-opacity:1"
+       x="52.57671"
+       y="16.167337"
+       id="text1"><tspan
+         sodipodi:role="line"
+         id="tspan1"
+         x="52.57671"
+         y="16.167337">Registro de Jornada de Trabalho</tspan><tspan
+         sodipodi:role="line"
+         id="tspan2"
+         x="52.57671"
+         y="23.222887"></tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:'Courier New';-inkscape-font-specification:'Courier New, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:none;stroke:#000000;stroke-width:0.499999;stroke-dasharray:none;stroke-opacity:1"
+       x="52.992943"
+       y="24.209204"
+       id="text3"><tspan
+         sodipodi:role="line"
+         id="tspan3"
+         style="font-size:3.52778px;stroke-width:0.5"
+         x="52.992943"
+         y="24.209204">Bom dia/tarde/noite, Fulano</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'Courier New';-inkscape-font-specification:'Courier New, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:none;stroke:#000000;stroke-width:0.499999;stroke-dasharray:none;stroke-opacity:1"
+       x="52.992943"
+       y="31.095291"
+       id="text4"><tspan
+         sodipodi:role="line"
+         id="tspan4"
+         style="font-size:3.88056px;stroke-width:0.5"
+         x="52.992943"
+         y="31.095291">Data e hora atual</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'Courier New';-inkscape-font-specification:'Courier New, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:none;stroke:#000000;stroke-width:0.499999;stroke-dasharray:none;stroke-opacity:1"
+       x="72.318413"
+       y="86.796783"
+       id="text5"><tspan
+         sodipodi:role="line"
+         id="tspan5"
+         style="stroke-width:0.5"
+         x="72.318413"
+         y="86.796783">Inicial | Config | Histórico</tspan></text>
+    <g
+       id="g8"
+       transform="translate(0.47713947,2.6406266)">
+      <g
+         id="g7">
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;font-family:'Courier New';-inkscape-font-specification:'Courier New, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:none;stroke:#000000;stroke-width:0.499999;stroke-dasharray:none;stroke-opacity:1"
+           x="73.793716"
+           y="37.247383"
+           id="text6"><tspan
+             sodipodi:role="line"
+             id="tspan6"
+             style="font-size:4.23333px;stroke-width:0.5"
+             x="73.793716"
+             y="37.247383">Entrada:</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;font-family:'Courier New';-inkscape-font-specification:'Courier New, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:none;stroke:#000000;stroke-width:0.499999;stroke-dasharray:none;stroke-opacity:1"
+           x="68.712891"
+           y="46.270634"
+           id="text6-0"><tspan
+             sodipodi:role="line"
+             id="tspan6-3"
+             style="font-size:4.23333px;stroke-width:0.5"
+             x="68.712891"
+             y="46.270634">Intercalo:</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;font-family:'Courier New';-inkscape-font-specification:'Courier New, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:none;stroke:#000000;stroke-width:0.499999;stroke-dasharray:none;stroke-opacity:1"
+           x="78.874535"
+           y="54.842037"
+           id="text6-3"><tspan
+             sodipodi:role="line"
+             id="tspan6-2"
+             style="font-size:4.23333px;stroke-width:0.5"
+             x="78.874535"
+             y="54.842037">Volta:</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;font-family:'Courier New';-inkscape-font-specification:'Courier New, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:none;stroke:#000000;stroke-width:0.499999;stroke-dasharray:none;stroke-opacity:1"
+           x="78.874535"
+           y="63.328133"
+           id="text6-5"><tspan
+             sodipodi:role="line"
+             id="tspan6-4"
+             style="font-size:4.23333px;stroke-width:0.5"
+             x="78.874535"
+             y="63.328133">Saída:</tspan></text>
+      </g>
+      <g
+         id="g6"
+         transform="translate(-5.2916669)">
+        <rect
+           style="fill:none;stroke:#000000;stroke-width:0.499999;stroke-dasharray:none;stroke-opacity:1"
+           id="rect6"
+           width="42.333332"
+           height="6.3499999"
+           x="102.81781"
+           y="32.80941" />
+        <rect
+           style="fill:none;stroke:#000000;stroke-width:0.499999;stroke-dasharray:none;stroke-opacity:1"
+           id="rect6-9"
+           width="42.333332"
+           height="6.3499999"
+           x="102.81781"
+           y="41.832661" />
+        <rect
+           style="fill:none;stroke:#000000;stroke-width:0.499999;stroke-dasharray:none;stroke-opacity:1"
+           id="rect6-2"
+           width="42.333332"
+           height="6.3499999"
+           x="102.81781"
+           y="50.404068" />
+        <rect
+           style="fill:none;stroke:#000000;stroke-width:0.499999;stroke-dasharray:none;stroke-opacity:1"
+           id="rect6-4"
+           width="42.333332"
+           height="6.3499999"
+           x="102.81781"
+           y="58.814713" />
+      </g>
+    </g>
+    <g
+       id="g9"
+       transform="translate(-1.4349823)">
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:'Courier New';-inkscape-font-specification:'Courier New, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:0;fill:#ff0000;stroke:#fa0000;stroke-width:0.5;stroke-dasharray:none;stroke-opacity:1"
+         x="62.831177"
+         y="76.387573"
+         id="text8"
+         transform="translate(19.670204,1.0583333)"><tspan
+           id="tspan8"
+           style="font-size:4.93889px;fill:#ff0000;stroke:#fa0000;stroke-width:0.5;stroke-dasharray:none;stroke-opacity:1"
+           x="62.831177"
+           y="76.387573">Sair às: xx:xx h </tspan></text>
+      <rect
+         style="fill:none;stroke:#fa0000;stroke-width:0.5;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="rect8"
+         width="63.172379"
+         height="9.5806446"
+         x="74.848793"
+         y="71.25605" />
+    </g>
+  </g>
+</svg>
