@@ -7,7 +7,7 @@
    viewBox="0 0 210 297"
    version="1.1"
    id="svg1"
-   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
    sodipodi:docname="wireframes.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
@@ -24,10 +24,10 @@
      inkscape:deskcolor="#ffffff"
      inkscape:document-units="px"
      inkscape:zoom="0.88372615"
-     inkscape:cx="392.08979"
-     inkscape:cy="622.93053"
-     inkscape:window-width="1366"
-     inkscape:window-height="699"
+     inkscape:cx="994.08623"
+     inkscape:cy="166.34112"
+     inkscape:window-width="1280"
+     inkscape:window-height="741"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
@@ -40,7 +40,10 @@
        id="grid2842"
        spacingx="2.1166667"
        spacingy="2.1166667"
-       dotted="false" />
+       dotted="false"
+       originx="0"
+       originy="0"
+       units="px" />
   </sodipodi:namedview>
   <defs
      id="defs1">
@@ -74,7 +77,7 @@
          id="tspan2844"
          style="font-size:4.93889px;stroke-width:0.264583"
          x="21.053324"
-         y="-3.0423632">Tela inicial: visão geral</tspan></text>
+         y="-3.0423632">Tela inicial; dia de trabalho; visão geral</tspan></text>
     <g
        id="g4888">
       <rect
@@ -97,7 +100,7 @@
              id="tspan8"
              style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#ff0000;stroke:none;stroke-width:0.500063;stroke-dasharray:none;stroke-opacity:1"
              x="62.831177"
-             y="76.387573">Estimativa para sair: xx:xx h </tspan></text>
+             y="76.387573">Estimativa de saída: xx:xx h </tspan></text>
         <rect
            style="fill:none;stroke:#fa0000;stroke-width:0.320545;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
            id="rect8"
@@ -233,6 +236,121 @@
            x="62.557178"
            y="82.550003">Início | Histórico | Configuração</tspan></text>
     </g>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="-158.34351"
+       y="-3.0423632"
+       id="text2846-6"><tspan
+         sodipodi:role="line"
+         id="tspan2844-7"
+         style="font-size:4.93889px;stroke-width:0.264583"
+         x="-158.34351"
+         y="-3.0423632">Tela inicial; dia de folga</tspan></text>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.509996;stroke-dasharray:none;stroke-opacity:1"
+       id="rect1-6"
+       width="158.24001"
+       height="84.15667"
+       x="-158.23055"
+       y="0" />
+    <g
+       id="g2">
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:0;fill:#ff0000;stroke:none;stroke-width:0.500063;stroke-dasharray:none;stroke-opacity:1"
+         x="62.831177"
+         y="76.387573"
+         id="text8-8"
+         transform="matrix(1.0196728,0,0,1.1078269,-175.14593,-14.323084)"><tspan
+           id="tspan8-72"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#ff0000;stroke:none;stroke-width:0.500063;stroke-dasharray:none;stroke-opacity:1"
+           x="62.831177"
+           y="76.387573">Saldo do mês: xx:xx h </tspan></text>
+      <rect
+         style="fill:none;stroke:#fa0000;stroke-width:0.340687;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="rect8-8"
+         width="94.816666"
+         height="10.583331"
+         x="-126.48055"
+         y="63.500004" />
+    </g>
+    <g
+       id="g2-3"
+       transform="translate(349.25003,2.1166667)">
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:0;fill:#ff0000;stroke:none;stroke-width:0.500063;stroke-dasharray:none;stroke-opacity:1"
+         x="62.831177"
+         y="76.387573"
+         id="text8-8-3"
+         transform="matrix(1.0196728,0,0,1.1078269,-175.14593,-14.323084)"><tspan
+           id="tspan8-72-3"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#ff0000;stroke:none;stroke-width:0.500063;stroke-dasharray:none;stroke-opacity:1"
+           x="62.831177"
+           y="76.387573">Saldo do mês: xx:xx h </tspan></text>
+      <rect
+         style="fill:none;stroke:#fa0000;stroke-width:0.340687;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="rect8-8-7"
+         width="94.816666"
+         height="10.583331"
+         x="-126.48055"
+         y="63.500004" />
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.9389px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="-124.51211"
+       y="8.5356531"
+       id="text2850-2"><tspan
+         sodipodi:role="line"
+         id="tspan2848-9"
+         style="stroke-width:0.264583"
+         x="-124.51211"
+         y="8.5356531">Registro de Jornada de Trabalho</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="-131.43315"
+       y="15.380627"
+       id="text2916-9"><tspan
+         sodipodi:role="line"
+         id="tspan2914-6"
+         style="font-size:3.52778px;stroke-width:0.264583"
+         x="-131.43315"
+         y="15.380627">Bom dia/tarde/noite, Fulano</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="-131.4068"
+       y="22.170048"
+       id="text2924-0"><tspan
+         sodipodi:role="line"
+         id="tspan2922-2"
+         style="stroke-width:0.264583"
+         x="-131.4068"
+         y="22.170048">Data e hora atual</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.58611px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;stroke-width:0.264583"
+       x="-110.82143"
+       y="43.419682"
+       id="text2924-0-4"><tspan
+         sodipodi:role="line"
+         id="tspan2"
+         x="-110.82143"
+         y="43.419682">Hoje é seu dia de Folga</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke:none;stroke-width:0.264583;stroke-dasharray:none;stroke-opacity:1"
+       x="-116.84003"
+       y="82.550003"
+       id="text3660-8"><tspan
+         sodipodi:role="line"
+         id="tspan3658-7"
+         style="stroke:none;stroke-width:0.264583"
+         x="-116.84003"
+         y="82.550003">Início | Histórico | Configuração</tspan></text>
     <rect
        style="fill:none;stroke:#000000;stroke-width:0.509996;stroke-dasharray:none;stroke-opacity:1"
        id="rect1-2"
@@ -253,7 +371,7 @@
            id="tspan8-7"
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#ff0000;stroke:none;stroke-width:0.500063;stroke-dasharray:none;stroke-opacity:1"
            x="62.831177"
-           y="76.387573">Estimativa para sair: xx:xx h </tspan></text>
+           y="76.387573">Estimativa de saĩda: xx:xx h </tspan></text>
       <rect
          style="fill:none;stroke:#fa0000;stroke-width:0.320545;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
          id="rect8-3"
@@ -337,6 +455,17 @@
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="111.0163"
+       y="137.35666"
+       id="text2950-3-3"><tspan
+         sodipodi:role="line"
+         id="tspan2948-6-5"
+         style="stroke-width:0.264583"
+         x="111.0163"
+         y="137.35666">Registrar</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
        x="56.904236"
        y="145.80586"
        id="text2954-1"><tspan
@@ -389,5 +518,994 @@
          style="font-size:4.93889px;stroke-width:0.264583"
          x="21.053324"
          y="102.58841">Tela inicial; dia de trabalho: estado 1 - entrada</tspan></text>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.509996;stroke-dasharray:none;stroke-opacity:1"
+       id="rect1-2-9"
+       width="158.24001"
+       height="84.15667"
+       x="21.47691"
+       y="211.76936" />
+    <g
+       id="g3724-8-4"
+       transform="matrix(1.0196728,0,0,1.1078263,-7.3545698,196.31485)">
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:0;fill:#ff0000;stroke:none;stroke-width:0.500063;stroke-dasharray:none;stroke-opacity:1"
+         x="62.831177"
+         y="76.387573"
+         id="text8-9-7"
+         transform="translate(-0.27758989,1.0213324)"><tspan
+           id="tspan8-7-8"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#ff0000;stroke:none;stroke-width:0.500063;stroke-dasharray:none;stroke-opacity:1"
+           x="62.831177"
+           y="76.387573">Estimativa de saĩda: xx:xx h </tspan></text>
+      <rect
+         style="fill:none;stroke:#fa0000;stroke-width:0.320545;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="rect8-3-4"
+         width="92.987343"
+         height="9.5532351"
+         x="59.412663"
+         y="71.269753" />
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.9389px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="55.195343"
+       y="220.30502"
+       id="text2850-6-5"><tspan
+         sodipodi:role="line"
+         id="tspan2848-1-0"
+         style="stroke-width:0.264583"
+         x="55.195343"
+         y="220.30502">Registro de Jornada de Trabalho</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="48.274296"
+       y="227.14999"
+       id="text2916-2-3"><tspan
+         sodipodi:role="line"
+         id="tspan2914-9-6"
+         style="font-size:3.52778px;stroke-width:0.264583"
+         x="48.274296"
+         y="227.14999">Bom dia/tarde/noite, Fulano</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="48.300648"
+       y="233.93941"
+       id="text2924-3-1"><tspan
+         sodipodi:role="line"
+         id="tspan2922-1-0"
+         style="stroke-width:0.264583"
+         x="48.300648"
+         y="233.93941">Data e hora atual</tspan></text>
+    <rect
+       style="fill:#d0d0d0;stroke:#000000;stroke-width:0.264583;stroke-dasharray:none;stroke-opacity:1;fill-opacity:1"
+       id="rect6-7-6"
+       width="42.333332"
+       height="6.3499999"
+       x="101.24277"
+       y="238.37407" />
+    <rect
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.264583;stroke-dasharray:none;stroke-opacity:1"
+       id="rect6-9-8-3"
+       width="42.333332"
+       height="6.3499999"
+       x="101.24277"
+       y="247.04251" />
+    <rect
+       style="fill:#d0d0d0;fill-opacity:1;stroke:#000000;stroke-width:0.264583;stroke-dasharray:none;stroke-opacity:1"
+       id="rect6-2-4-2"
+       width="42.333332"
+       height="6.3499999"
+       x="101.24277"
+       y="255.71094" />
+    <rect
+       style="fill:#d0d0d0;fill-opacity:1;stroke:#000000;stroke-width:0.264583;stroke-dasharray:none;stroke-opacity:1"
+       id="rect6-4-5-0"
+       width="42.333332"
+       height="6.3499999"
+       x="101.24277"
+       y="264.37936" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="80.577423"
+       y="242.99576"
+       id="text2950-3-6"><tspan
+         sodipodi:role="line"
+         id="tspan2948-6-1"
+         style="stroke-width:0.264583"
+         x="80.577423"
+         y="242.99576">Entrada:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="111.32654"
+       y="251.75923"
+       id="text2950-3-3-5"><tspan
+         sodipodi:role="line"
+         id="tspan2948-6-5-5"
+         style="stroke-width:0.264583"
+         x="111.32654"
+         y="251.75923">Registrar</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="116.5687"
+       y="242.66095"
+       id="text2950-3-3-5-5"><tspan
+         sodipodi:role="line"
+         id="tspan2948-6-5-5-8"
+         style="stroke-width:0.264583"
+         x="116.5687"
+         y="242.66095">08:00</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="57.214474"
+       y="251.74188"
+       id="text2954-1-4"><tspan
+         sodipodi:role="line"
+         id="tspan2952-0-7"
+         style="stroke-width:0.264583"
+         x="57.214474"
+         y="251.74188">Início interavalo:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="57.214474"
+       y="260.34305"
+       id="text2958-6-6"><tspan
+         sodipodi:role="line"
+         id="tspan2956-3-5"
+         style="stroke-width:0.264583"
+         x="57.214474"
+         y="260.34305">Retorno intervalo:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="85.250008"
+       y="269.07874"
+       id="text2962-2-6"><tspan
+         sodipodi:role="line"
+         id="tspan2960-0-9"
+         style="stroke-width:0.264583"
+         x="85.250008"
+         y="269.07874">Saída:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke:none;stroke-width:0.264583;stroke-dasharray:none;stroke-opacity:1"
+       x="62.867416"
+       y="294.31937"
+       id="text3660-6-3"><tspan
+         sodipodi:role="line"
+         id="tspan3658-1-7"
+         style="stroke:none;stroke-width:0.264583"
+         x="62.867416"
+         y="294.31937">Início | Histórico | Configuração</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="21.363564"
+       y="208.52443"
+       id="text2846-3-4"><tspan
+         sodipodi:role="line"
+         id="tspan2844-6-5"
+         style="font-size:4.93889px;stroke-width:0.264583"
+         x="21.363564"
+         y="208.52443">Tela inicial; dia de trabalho: estado 2 - intervalo</tspan></text>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.509996;stroke-dasharray:none;stroke-opacity:1"
+       id="rect1-2-9-4"
+       width="158.24001"
+       height="84.15667"
+       x="21.387707"
+       y="317.81866" />
+    <g
+       id="g3724-8-4-4"
+       transform="matrix(1.0196728,0,0,1.1078263,-7.4437742,302.36413)">
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:0;fill:#ff0000;stroke:none;stroke-width:0.500063;stroke-dasharray:none;stroke-opacity:1"
+         x="62.831177"
+         y="76.387573"
+         id="text8-9-7-3"
+         transform="translate(-0.27758989,1.0213324)"><tspan
+           id="tspan8-7-8-0"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#ff0000;stroke:none;stroke-width:0.500063;stroke-dasharray:none;stroke-opacity:1"
+           x="62.831177"
+           y="76.387573">Estimativa de saĩda: xx:xx h </tspan></text>
+      <rect
+         style="fill:none;stroke:#fa0000;stroke-width:0.320545;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="rect8-3-4-7"
+         width="92.987343"
+         height="9.5532351"
+         x="59.412663"
+         y="71.269753" />
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.9389px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="55.10614"
+       y="326.35431"
+       id="text2850-6-5-8"><tspan
+         sodipodi:role="line"
+         id="tspan2848-1-0-6"
+         style="stroke-width:0.264583"
+         x="55.10614"
+         y="326.35431">Registro de Jornada de Trabalho</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="48.185093"
+       y="333.19928"
+       id="text2916-2-3-8"><tspan
+         sodipodi:role="line"
+         id="tspan2914-9-6-8"
+         style="font-size:3.52778px;stroke-width:0.264583"
+         x="48.185093"
+         y="333.19928">Bom dia/tarde/noite, Fulano</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="48.211445"
+       y="339.98871"
+       id="text2924-3-1-4"><tspan
+         sodipodi:role="line"
+         id="tspan2922-1-0-3"
+         style="stroke-width:0.264583"
+         x="48.211445"
+         y="339.98871">Data e hora atual</tspan></text>
+    <rect
+       style="fill:#d0d0d0;fill-opacity:1;stroke:#000000;stroke-width:0.264583;stroke-dasharray:none;stroke-opacity:1"
+       id="rect6-7-6-1"
+       width="42.333332"
+       height="6.3499999"
+       x="101.15356"
+       y="344.42337" />
+    <rect
+       style="fill:#d0d0d0;fill-opacity:1;stroke:#000000;stroke-width:0.264583;stroke-dasharray:none;stroke-opacity:1"
+       id="rect6-9-8-3-4"
+       width="42.333332"
+       height="6.3499999"
+       x="101.15356"
+       y="353.0918" />
+    <rect
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.264583;stroke-dasharray:none;stroke-opacity:1"
+       id="rect6-2-4-2-9"
+       width="42.333332"
+       height="6.3499999"
+       x="101.15356"
+       y="361.76022" />
+    <rect
+       style="fill:#d0d0d0;fill-opacity:1;stroke:#000000;stroke-width:0.264583;stroke-dasharray:none;stroke-opacity:1"
+       id="rect6-4-5-0-2"
+       width="42.333332"
+       height="6.3499999"
+       x="101.15356"
+       y="370.42865" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="80.48822"
+       y="349.04504"
+       id="text2950-3-6-0"><tspan
+         sodipodi:role="line"
+         id="tspan2948-6-1-6"
+         style="stroke-width:0.264583"
+         x="80.48822"
+         y="349.04504">Entrada:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="111.23734"
+       y="366.27533"
+       id="text2950-3-3-5-8"><tspan
+         sodipodi:role="line"
+         id="tspan2948-6-5-5-9"
+         style="stroke-width:0.264583"
+         x="111.23734"
+         y="366.27533">Registrar</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="57.125271"
+       y="357.79117"
+       id="text2954-1-4-2"><tspan
+         sodipodi:role="line"
+         id="tspan2952-0-7-6"
+         style="stroke-width:0.264583"
+         x="57.125271"
+         y="357.79117">Início interavalo:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="57.125271"
+       y="366.39233"
+       id="text2958-6-6-6"><tspan
+         sodipodi:role="line"
+         id="tspan2956-3-5-4"
+         style="stroke-width:0.264583"
+         x="57.125271"
+         y="366.39233">Retorno intervalo:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="85.160805"
+       y="375.12802"
+       id="text2962-2-6-9"><tspan
+         sodipodi:role="line"
+         id="tspan2960-0-9-5"
+         style="stroke-width:0.264583"
+         x="85.160805"
+         y="375.12802">Saída:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke:none;stroke-width:0.264583;stroke-dasharray:none;stroke-opacity:1"
+       x="62.778214"
+       y="400.36865"
+       id="text3660-6-3-0"><tspan
+         sodipodi:role="line"
+         id="tspan3658-1-7-4"
+         style="stroke:none;stroke-width:0.264583"
+         x="62.778214"
+         y="400.36865">Início | Histórico | Configuração</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="21.274361"
+       y="314.57373"
+       id="text2846-3-4-8"><tspan
+         sodipodi:role="line"
+         id="tspan2844-6-5-7"
+         style="font-size:4.93889px;stroke-width:0.264583"
+         x="21.274361"
+         y="314.57373">Tela inicial; dia de trabalho: estado 3 - volta</tspan></text>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.509996;stroke-dasharray:none;stroke-opacity:1"
+       id="rect1-2-9-4-2"
+       width="158.24001"
+       height="84.15667"
+       x="21.318792"
+       y="423.61896" />
+    <g
+       id="g3724-8-4-4-9"
+       transform="matrix(1.0196728,0,0,1.1078263,-7.5126889,408.16444)">
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:0;fill:#ff0000;stroke:none;stroke-width:0.500063;stroke-dasharray:none;stroke-opacity:1"
+         x="62.831177"
+         y="76.387573"
+         id="text8-9-7-3-3"
+         transform="translate(-0.27758989,1.0213324)"><tspan
+           id="tspan8-7-8-0-9"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#ff0000;stroke:none;stroke-width:0.500063;stroke-dasharray:none;stroke-opacity:1"
+           x="62.831177"
+           y="76.387573">Estimativa de saĩda: xx:xx h </tspan></text>
+      <rect
+         style="fill:none;stroke:#fa0000;stroke-width:0.320545;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="rect8-3-4-7-0"
+         width="92.987343"
+         height="9.5532351"
+         x="59.412663"
+         y="71.269753" />
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.9389px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="55.037228"
+       y="432.1546"
+       id="text2850-6-5-8-8"><tspan
+         sodipodi:role="line"
+         id="tspan2848-1-0-6-8"
+         style="stroke-width:0.264583"
+         x="55.037228"
+         y="432.1546">Registro de Jornada de Trabalho</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="48.11618"
+       y="438.99957"
+       id="text2916-2-3-8-5"><tspan
+         sodipodi:role="line"
+         id="tspan2914-9-6-8-0"
+         style="font-size:3.52778px;stroke-width:0.264583"
+         x="48.11618"
+         y="438.99957">Bom dia/tarde/noite, Fulano</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="48.142532"
+       y="445.789"
+       id="text2924-3-1-4-9"><tspan
+         sodipodi:role="line"
+         id="tspan2922-1-0-3-6"
+         style="stroke-width:0.264583"
+         x="48.142532"
+         y="445.789">Data e hora atual</tspan></text>
+    <rect
+       style="fill:#d0d0d0;fill-opacity:1;stroke:#000000;stroke-width:0.264583;stroke-dasharray:none;stroke-opacity:1"
+       id="rect6-7-6-1-3"
+       width="42.333332"
+       height="6.3499999"
+       x="101.08464"
+       y="450.22366" />
+    <rect
+       style="fill:#d0d0d0;fill-opacity:1;stroke:#000000;stroke-width:0.264583;stroke-dasharray:none;stroke-opacity:1"
+       id="rect6-9-8-3-4-8"
+       width="42.333332"
+       height="6.3499999"
+       x="101.08464"
+       y="458.89209" />
+    <rect
+       style="fill:#d0d0d0;fill-opacity:1;stroke:#000000;stroke-width:0.264583;stroke-dasharray:none;stroke-opacity:1"
+       id="rect6-2-4-2-9-5"
+       width="42.333332"
+       height="6.3499999"
+       x="101.08464"
+       y="467.56052" />
+    <rect
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.264583;stroke-dasharray:none;stroke-opacity:1"
+       id="rect6-4-5-0-2-6"
+       width="42.333332"
+       height="6.3499999"
+       x="101.08464"
+       y="476.22894" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="80.419304"
+       y="454.84534"
+       id="text2950-3-6-0-1"><tspan
+         sodipodi:role="line"
+         id="tspan2948-6-1-6-1"
+         style="stroke-width:0.264583"
+         x="80.419304"
+         y="454.84534">Entrada:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="111.16843"
+       y="480.54242"
+       id="text2950-3-3-5-8-5"><tspan
+         sodipodi:role="line"
+         id="tspan2948-6-5-5-9-9"
+         style="stroke-width:0.264583"
+         x="111.16843"
+         y="480.54242">Registrar</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="57.056358"
+       y="463.59146"
+       id="text2954-1-4-2-8"><tspan
+         sodipodi:role="line"
+         id="tspan2952-0-7-6-4"
+         style="stroke-width:0.264583"
+         x="57.056358"
+         y="463.59146">Início interavalo:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="57.056358"
+       y="472.19263"
+       id="text2958-6-6-6-8"><tspan
+         sodipodi:role="line"
+         id="tspan2956-3-5-4-1"
+         style="stroke-width:0.264583"
+         x="57.056358"
+         y="472.19263">Retorno intervalo:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="85.091888"
+       y="480.92831"
+       id="text2962-2-6-9-0"><tspan
+         sodipodi:role="line"
+         id="tspan2960-0-9-5-3"
+         style="stroke-width:0.264583"
+         x="85.091888"
+         y="480.92831">Saída:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke:none;stroke-width:0.264583;stroke-dasharray:none;stroke-opacity:1"
+       x="62.709297"
+       y="506.16895"
+       id="text3660-6-3-0-0"><tspan
+         sodipodi:role="line"
+         id="tspan3658-1-7-4-4"
+         style="stroke:none;stroke-width:0.264583"
+         x="62.709297"
+         y="506.16895">Início | Histórico | Configuração</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="21.205446"
+       y="420.37402"
+       id="text2846-3-4-8-4"><tspan
+         sodipodi:role="line"
+         id="tspan2844-6-5-7-4"
+         style="font-size:4.93889px;stroke-width:0.264583"
+         x="21.205446"
+         y="420.37402">Tela inicial; dia de trabalho: estado 4 - saída</tspan></text>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.509996;stroke-dasharray:none;stroke-opacity:1"
+       id="rect1-2-9-4-2-1"
+       width="158.24001"
+       height="84.15667"
+       x="21.275026"
+       y="529.28046" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:0;fill:#ff0000;stroke:none;stroke-width:0.500063;stroke-dasharray:none;stroke-opacity:1"
+       x="62.831177"
+       y="76.387573"
+       id="text8-9-7-3-3-5"
+       transform="matrix(1.0196728,0,0,1.1078263,4.3596415,514.95739)"><tspan
+         id="tspan8-7-8-0-9-9"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#ff0000;stroke:none;stroke-width:0.500063;stroke-dasharray:none;stroke-opacity:1"
+         x="62.831177"
+         y="76.387573">Saldo do dia: xx:xx h </tspan></text>
+    <rect
+       style="fill:none;stroke:#fa0000;stroke-width:0.340687;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       id="rect8-3-4-7-0-6"
+       width="94.816666"
+       height="10.583325"
+       x="53.025021"
+       y="592.78046" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.9389px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="54.993462"
+       y="537.8161"
+       id="text2850-6-5-8-8-2"><tspan
+         sodipodi:role="line"
+         id="tspan2848-1-0-6-8-1"
+         style="stroke-width:0.264583"
+         x="54.993462"
+         y="537.8161">Registro de Jornada de Trabalho</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="48.072414"
+       y="544.66107"
+       id="text2916-2-3-8-5-7"><tspan
+         sodipodi:role="line"
+         id="tspan2914-9-6-8-0-8"
+         style="font-size:3.52778px;stroke-width:0.264583"
+         x="48.072414"
+         y="544.66107">Bom dia/tarde/noite, Fulano</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="48.098766"
+       y="551.4505"
+       id="text2924-3-1-4-9-5"><tspan
+         sodipodi:role="line"
+         id="tspan2922-1-0-3-6-7"
+         style="stroke-width:0.264583"
+         x="48.098766"
+         y="551.4505">Data e hora atual</tspan></text>
+    <rect
+       style="fill:#d0d0d0;fill-opacity:1;stroke:#000000;stroke-width:0.264583;stroke-dasharray:none;stroke-opacity:1"
+       id="rect6-7-6-1-3-4"
+       width="42.333332"
+       height="6.3499999"
+       x="101.04087"
+       y="555.88513" />
+    <rect
+       style="fill:#d0d0d0;fill-opacity:1;stroke:#000000;stroke-width:0.264583;stroke-dasharray:none;stroke-opacity:1"
+       id="rect6-9-8-3-4-8-1"
+       width="42.333332"
+       height="6.3499999"
+       x="101.04087"
+       y="564.55359" />
+    <rect
+       style="fill:#d0d0d0;fill-opacity:1;stroke:#000000;stroke-width:0.264583;stroke-dasharray:none;stroke-opacity:1"
+       id="rect6-2-4-2-9-5-8"
+       width="42.333332"
+       height="6.3499999"
+       x="101.04087"
+       y="573.22198" />
+    <rect
+       style="fill:#d0d0d0;fill-opacity:1;stroke:#000000;stroke-width:0.264583;stroke-dasharray:none;stroke-opacity:1"
+       id="rect6-4-5-0-2-6-5"
+       width="42.333332"
+       height="6.3499999"
+       x="101.04087"
+       y="581.89044" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="80.375534"
+       y="560.50684"
+       id="text2950-3-6-0-1-9"><tspan
+         sodipodi:role="line"
+         id="tspan2948-6-1-6-1-7"
+         style="stroke-width:0.264583"
+         x="80.375534"
+         y="560.50684">Entrada:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="116.30194"
+       y="586.20392"
+       id="text2950-3-3-5-8-5-5"><tspan
+         sodipodi:role="line"
+         id="tspan2948-6-5-5-9-9-3"
+         style="stroke-width:0.264583"
+         x="116.30194"
+         y="586.20392">17:00</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="57.012592"
+       y="569.25293"
+       id="text2954-1-4-2-8-8"><tspan
+         sodipodi:role="line"
+         id="tspan2952-0-7-6-4-8"
+         style="stroke-width:0.264583"
+         x="57.012592"
+         y="569.25293">Início interavalo:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="57.012592"
+       y="577.85413"
+       id="text2958-6-6-6-8-3"><tspan
+         sodipodi:role="line"
+         id="tspan2956-3-5-4-1-1"
+         style="stroke-width:0.264583"
+         x="57.012592"
+         y="577.85413">Retorno intervalo:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="85.048119"
+       y="586.58978"
+       id="text2962-2-6-9-0-8"><tspan
+         sodipodi:role="line"
+         id="tspan2960-0-9-5-3-9"
+         style="stroke-width:0.264583"
+         x="85.048119"
+         y="586.58978">Saída:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke:none;stroke-width:0.264583;stroke-dasharray:none;stroke-opacity:1"
+       x="62.665531"
+       y="611.83044"
+       id="text3660-6-3-0-0-6"><tspan
+         sodipodi:role="line"
+         id="tspan3658-1-7-4-4-4"
+         style="stroke:none;stroke-width:0.264583"
+         x="62.665531"
+         y="611.83044">Início | Histórico | Configuração</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="21.16168"
+       y="526.03552"
+       id="text2846-3-4-8-4-3"><tspan
+         sodipodi:role="line"
+         id="tspan2844-6-5-7-4-3"
+         style="font-size:4.93889px;stroke-width:0.264583"
+         x="21.16168"
+         y="526.03552">Tela inicial; dia de trabalho: estado 5 - saldo</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:4.9389px;font-family:'Courier New';-inkscape-font-specification:'Courier New, Normal';writing-mode:lr-tb;direction:ltr;fill:#d0d0d0;fill-opacity:1;stroke:#fa0000;stroke-width:0.499999;stroke-linejoin:round"
+       x="115.56653"
+       y="242.51009"
+       id="text1"><tspan
+         sodipodi:role="line"
+         id="tspan1"
+         style="stroke-width:0.5"
+         x="115.56653"
+         y="242.51009" /></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="115.399"
+       y="349.13614"
+       id="text2950-3-3-5-5-7"><tspan
+         sodipodi:role="line"
+         id="tspan2948-6-5-5-8-2"
+         style="stroke-width:0.264583"
+         x="115.399"
+         y="349.13614">08:00</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="115.65667"
+       y="357.97876"
+       id="text2950-3-3-5-5-9"><tspan
+         sodipodi:role="line"
+         id="tspan2948-6-5-5-8-9"
+         style="stroke-width:0.264583"
+         x="115.65667"
+         y="357.97876">12:00</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="116.30417"
+       y="454.73981"
+       id="text2950-3-3-5-5-7-1"><tspan
+         sodipodi:role="line"
+         id="tspan2948-6-5-5-8-2-1"
+         style="stroke-width:0.264583"
+         x="116.30417"
+         y="454.73981">08:00</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="116.56184"
+       y="463.58243"
+       id="text2950-3-3-5-5-9-0"><tspan
+         sodipodi:role="line"
+         id="tspan2948-6-5-5-8-9-3"
+         style="stroke-width:0.264583"
+         x="116.56184"
+         y="463.58243">12:00</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="116.01324"
+       y="472.3623"
+       id="text2950-3-3-5-5-9-0-1"><tspan
+         sodipodi:role="line"
+         id="tspan2948-6-5-5-8-9-3-9"
+         style="stroke-width:0.264583"
+         x="116.01324"
+         y="472.3623">13:00</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="116.4785"
+       y="560.68439"
+       id="text2950-3-3-5-5-7-1-8"><tspan
+         sodipodi:role="line"
+         id="tspan2948-6-5-5-8-2-1-0"
+         style="stroke-width:0.264583"
+         x="116.4785"
+         y="560.68439">08:00</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="116.73618"
+       y="569.52704"
+       id="text2950-3-3-5-5-9-0-5"><tspan
+         sodipodi:role="line"
+         id="tspan2948-6-5-5-8-9-3-6"
+         style="stroke-width:0.264583"
+         x="116.73618"
+         y="569.52704">12:00</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="116.30194"
+       y="578.30688"
+       id="text2950-3-3-5-5-9-0-1-6"><tspan
+         sodipodi:role="line"
+         id="tspan2948-6-5-5-8-9-3-9-4"
+         style="stroke-width:0.264583"
+         x="116.30194"
+         y="578.30688">13:00</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="190.13168"
+       y="-1.3160876"
+       id="text2846-5"><tspan
+         sodipodi:role="line"
+         id="tspan2844-2"
+         style="font-size:4.93889px;stroke-width:0.264583"
+         x="190.13168"
+         y="-1.3160876">Tela histórico</tspan></text>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.509996;stroke-dasharray:none;stroke-opacity:1"
+       id="rect1-0"
+       width="158.24001"
+       height="84.15667"
+       x="190.50002"
+       y="0" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.9389px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="222.04453"
+       y="8.5356531"
+       id="text2850-4"><tspan
+         sodipodi:role="line"
+         id="tspan2848-0"
+         style="stroke-width:0.264583"
+         x="222.04453"
+         y="8.5356531">Histórico de Jornada de Trabalho</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke:none;stroke-width:0.264583;stroke-dasharray:none;stroke-opacity:1"
+       x="231.89053"
+       y="82.550003"
+       id="text3660-4"><tspan
+         sodipodi:role="line"
+         id="tspan3658-3"
+         style="stroke:none;stroke-width:0.264583"
+         x="231.89053"
+         y="82.550003">Início | Histórico | Configuração</tspan></text>
+    <rect
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.191272;stroke-dasharray:none;stroke-opacity:1"
+       id="rect6-2-4-2-9-4"
+       width="21.871321"
+       height="6.4233108"
+       x="232.55467"
+       y="13.295352" />
+    <rect
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.297296;stroke-dasharray:none;stroke-opacity:1"
+       id="rect6-2-4-2-9-4-6"
+       width="116.12282"
+       height="42.186405"
+       x="211.81361"
+       y="21.313597" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+       x="222.64154"
+       y="17.912151"
+       id="text2924-2"><tspan
+         sodipodi:role="line"
+         id="tspan2922-5"
+         style="stroke-width:0.264583"
+         x="222.64154"
+         y="17.912151">Mês:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.499999;stroke-linejoin:round;stroke-opacity:1"
+       x="235.81078"
+       y="18.096573"
+       id="text3"><tspan
+         sodipodi:role="line"
+         id="tspan3"
+         x="235.81078"
+         y="18.096573">atual </tspan></text>
+    <text
+       style="font-size:4.23333px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono, Normal';stroke-width:0.5;stroke-linejoin:round"
+       x="250.44705"
+       y="17.664558"
+       id="text6"><tspan
+         sodipodi:role="line"
+         id="tspan6"
+         x="250.44705"
+         y="17.664558">↓</tspan></text>
+    <g
+       id="g7"
+       transform="translate(0,0.02455854)">
+      <rect
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.191272;stroke-dasharray:none;stroke-opacity:1"
+         id="rect6-2-4-2-9-4-3"
+         width="21.871321"
+         height="6.4233108"
+         x="295.61252"
+         y="13.270793" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
+         x="285.6994"
+         y="17.887594"
+         id="text2924-2-8"><tspan
+           sodipodi:role="line"
+           id="tspan2922-5-3"
+           style="stroke-width:0.264583"
+           x="285.6994"
+           y="17.887594">Ano:</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.499999;stroke-linejoin:round;stroke-opacity:1"
+         x="298.86862"
+         y="18.072016"
+         id="text3-3"><tspan
+           sodipodi:role="line"
+           id="tspan3-3"
+           x="298.86862"
+           y="18.072016">atual </tspan></text>
+      <text
+         style="font-size:4.23333px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono, Normal';stroke-width:0.5;stroke-linejoin:round"
+         x="313.50491"
+         y="17.640001"
+         id="text6-8"><tspan
+           sodipodi:role="line"
+           id="tspan6-0"
+           x="313.50491"
+           y="17.640001">↓</tspan></text>
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:Sans;-inkscape-font-specification:'Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       x="215.68831"
+       y="26.018417"
+       id="text7"><tspan
+         sodipodi:role="line"
+         id="tspan7"
+         style="stroke-width:0.264583"
+         x="215.68831"
+         y="26.018417">Data</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:Sans;-inkscape-font-specification:'Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       x="232.26634"
+       y="26.018417"
+       id="text9"><tspan
+         sodipodi:role="line"
+         id="tspan9"
+         style="stroke-width:0.264583"
+         x="232.26634"
+         y="26.018417">Entrada</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:Sans;-inkscape-font-specification:'Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       x="252.03094"
+       y="26.018417"
+       id="text10"><tspan
+         sodipodi:role="line"
+         id="tspan10"
+         style="stroke-width:0.264583"
+         x="252.03094"
+         y="26.018417">Intervalo</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:Sans;-inkscape-font-specification:'Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       x="276.57059"
+       y="26.018417"
+       id="text11"><tspan
+         sodipodi:role="line"
+         id="tspan11"
+         style="stroke-width:0.264583"
+         x="276.57059"
+         y="26.018417">Volta</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:Sans;-inkscape-font-specification:'Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       x="296.92117"
+       y="26.03006"
+       id="text12"><tspan
+         sodipodi:role="line"
+         id="tspan12"
+         style="stroke-width:0.264583"
+         x="296.92117"
+         y="26.03006">Saída</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:Sans;-inkscape-font-specification:'Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       x="314.96219"
+       y="26.03006"
+       id="text13"><tspan
+         sodipodi:role="line"
+         id="tspan13"
+         style="stroke-width:0.264583"
+         x="314.96219"
+         y="26.03006">Saldo</tspan></text>
+    <path
+       style="fill:#000000;fill-opacity:1;stroke:#00000f;stroke-width:0.26458333;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       d="m 211.66668,28.580088 116.41668,-0.42341"
+       id="path13" />
+    <path
+       style="fill:#000000;fill-opacity:1;stroke:#00000f;stroke-width:0.267191;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       d="m 228.60002,21.166667 0.25238,42.333335"
+       id="path14" />
+    <path
+       style="fill:#000000;fill-opacity:1;stroke:#00000f;stroke-width:0.264583;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       d="m 249.30996,21.166667 0.0444,42.334131"
+       id="path15" />
+    <path
+       style="fill:#000000;fill-opacity:1;stroke:#00000f;stroke-width:0.264583;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       d="M 269.93811,21.166667 V 63.500002"
+       id="path16" />
+    <path
+       style="fill:#000000;fill-opacity:1;stroke:#00000f;stroke-width:0.264583;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       d="M 290.62393,21.166667 290.4642,63.500002"
+       id="path17" />
+    <path
+       style="fill:#000000;fill-opacity:1;stroke:#00000f;stroke-width:0.264583;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       d="M 311.15002,21.166667 V 63.500002"
+       id="path18" />
   </g>
 </svg>
