@@ -11,6 +11,7 @@
    sodipodi:docname="wireframes.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
   <sodipodi:namedview
@@ -47,6 +48,18 @@
   </sodipodi:namedview>
   <defs
      id="defs1">
+    <linearGradient
+       id="linearGradient1"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#00da00;stop-opacity:1;"
+         offset="0"
+         id="stop1" />
+      <stop
+         style="stop-color:#000000;stop-opacity:0;"
+         offset="1"
+         id="stop2" />
+    </linearGradient>
     <inkscape:perspective
        sodipodi:type="inkscape:persp3d"
        inkscape:vp_x="0 : 148.5 : 1"
@@ -62,6 +75,15 @@
          offset="0"
          id="stop8" />
     </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1"
+       id="linearGradient2"
+       x1="317.64117"
+       y1="27.574938"
+       x2="317.64117"
+       y2="5.4390736"
+       gradientUnits="userSpaceOnUse" />
   </defs>
   <g
      inkscape:label="Layer 1"
@@ -1333,52 +1355,56 @@
          x="231.89053"
          y="82.550003">Início | Histórico | Configuração</tspan></text>
     <rect
-       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.191272;stroke-dasharray:none;stroke-opacity:1"
-       id="rect6-2-4-2-9-4"
-       width="21.871321"
-       height="6.4233108"
-       x="232.55467"
-       y="13.295352" />
-    <rect
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.297296;stroke-dasharray:none;stroke-opacity:1"
        id="rect6-2-4-2-9-4-6"
        width="116.12282"
        height="42.186405"
        x="211.81361"
        y="21.313597" />
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
-       x="222.64154"
-       y="17.912151"
-       id="text2924-2"><tspan
-         sodipodi:role="line"
-         id="tspan2922-5"
-         style="stroke-width:0.264583"
+    <g
+       id="g1"
+       transform="translate(-8.9958338)">
+      <rect
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.191272;stroke-dasharray:none;stroke-opacity:1"
+         id="rect6-2-4-2-9-4"
+         width="21.871321"
+         height="6.4233108"
+         x="232.55467"
+         y="13.295352" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono';fill:#000000;stroke-width:0.264583"
          x="222.64154"
-         y="17.912151">Mês:</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.499999;stroke-linejoin:round;stroke-opacity:1"
-       x="235.81078"
-       y="18.096573"
-       id="text3"><tspan
-         sodipodi:role="line"
-         id="tspan3"
+         y="17.912151"
+         id="text2924-2"><tspan
+           sodipodi:role="line"
+           id="tspan2922-5"
+           style="stroke-width:0.264583"
+           x="222.64154"
+           y="17.912151">Mês:</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.499999;stroke-linejoin:round;stroke-opacity:1"
          x="235.81078"
-         y="18.096573">atual </tspan></text>
-    <text
-       style="font-size:4.23333px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono, Normal';stroke-width:0.5;stroke-linejoin:round"
-       x="250.44705"
-       y="17.664558"
-       id="text6"><tspan
-         sodipodi:role="line"
-         id="tspan6"
+         y="18.096573"
+         id="text3"><tspan
+           sodipodi:role="line"
+           id="tspan3"
+           x="235.81078"
+           y="18.096573">atual </tspan></text>
+      <text
+         style="font-size:4.23333px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono, Normal';stroke-width:0.5;stroke-linejoin:round"
          x="250.44705"
-         y="17.664558">↓</tspan></text>
+         y="17.664558"
+         id="text6"><tspan
+           sodipodi:role="line"
+           id="tspan6"
+           x="250.44705"
+           y="17.664558">↓</tspan></text>
+    </g>
     <g
        id="g7"
-       transform="translate(0,0.02455854)">
+       transform="translate(-39.158352,0.02455854)">
       <rect
          style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.191272;stroke-dasharray:none;stroke-opacity:1"
          id="rect6-2-4-2-9-4-3"
@@ -1417,6 +1443,23 @@
            x="313.50491"
            y="17.640001">↓</tspan></text>
     </g>
+    <rect
+       style="fill:url(#linearGradient2);fill-opacity:1;stroke:#000000;stroke-width:0.26458333;stroke-dasharray:none;stroke-opacity:1;stroke-linejoin:bevel"
+       id="rect6-2-4-2-9-4-3-5"
+       width="21.871321"
+       height="6.4233108"
+       x="306.70554"
+       y="13.295351" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.499999;stroke-linejoin:round;stroke-opacity:1"
+       x="309.96164"
+       y="18.096575"
+       id="text3-3-9"><tspan
+         sodipodi:role="line"
+         id="tspan3-3-1"
+         x="309.96164"
+         y="18.096575">Editar</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.88056px;font-family:Sans;-inkscape-font-specification:'Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
