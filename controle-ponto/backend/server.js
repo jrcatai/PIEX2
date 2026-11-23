@@ -1,6 +1,7 @@
-const express = require('express');
-const cors = require('cors');
-const db = require('./database');
+const express = require("express");
+const cors = require("cors");
+const path = require("path");
+const db = require("./database");
 
 const app = express();
 app.use(cors());
@@ -8,8 +9,8 @@ app.use(express.json());
 
 // Funções auxiliares de cálculo de tempo
 function paraMinutos(hhmm) {
-  if (!hhmm || !hhmm.includes(':')) return null;
-  const [h, m] = hhmm.split(':').map(Number);
+  if (!hhmm || !hhmm.includes(":")) return null;
+  const [h, m] = hhmm.split(":").map(Number);
   return h * 60 + m;
 }
 
@@ -28,7 +29,10 @@ function calcularSaldoDia(registro, config) {
   }
 
   // Regra HU-002: se o intervalo feito for menor que o configurado, considera-se o intervalo mínimo configurado
-  const intervaloConsiderado = Math.max(intervaloReal, config.intervalo_minutos);
+  const intervaloConsiderado = Math.max(
+    intervaloReal,
+    config.intervalo_minutos,
+  );
   const tempoTotalBruto = sai - ent;
   const tempoTrabalhado = tempoTotalBruto - intervaloConsiderado;
 
@@ -36,18 +40,18 @@ function calcularSaldoDia(registro, config) {
 }
 
 // --- ROTAS DE CONFIGURAÇÃO ---
-app.get('/api/config', (req, res) => {
-  db.get('SELECT * FROM configuracoes WHERE id = 1', (err, row) => {
+app.get("/api/config", (req, res) => {
+  db.get("SELECT * FROM configuracoes WHERE id = 1", (err, row) => {
     if (err) return res.status(500).json({ error: err.message });
     res.json({
       ...row,
-      dias_folga_fixos: JSON.parse(row.dias_folga_fixos || '[]'),
-      dias_folga_especificos: JSON.parse(row.dias_folga_especificos || '[]'),
+      dias_folga_fixos: JSON.parse(row.dias_folga_fixos || "[]"),
+      dias_folga_especificos: JSON.parse(row.dias_folga_especificos || "[]"),
     });
   });
 });
 
-app.put('/api/config', (req, res) => {
+app.put("/api/config", (req, res) => {
   const {
     nome_usuario,
     jornada_minutos,
@@ -74,23 +78,24 @@ app.put('/api/config', (req, res) => {
     function (err) {
       if (err) return res.status(500).json({ error: err.message });
       res.json({ success: true });
-    }
+    },
   );
 });
 
 // --- ROTAS DE REGISTROS ---
 // Buscar um dia específico
-app.get('/api/registros/:data', (req, res) => {
+app.get("/api/registros/:data", (req, res) => {
   const { data } = req.params;
-  db.get('SELECT * FROM registros WHERE data = ?', [data], (err, row) => {
+  db.get("SELECT * FROM registros WHERE data = ?", [data], (err, row) => {
     if (err) return res.status(500).json({ error: err.message });
     res.json(row || null);
   });
 });
 
 // Salvar ou atualizar registro de um dia
-app.post('/api/registros', (req, res) => {
-  const { data, entrada, inicio_intervalo, volta_intervalo, saida, eh_folga } = req.body;
+app.post("/api/registros", (req, res) => {
+  const { data, entrada, inicio_intervalo, volta_intervalo, saida, eh_folga } =
+    req.body;
 
   db.run(
     `INSERT INTO registros (data, entrada, inicio_intervalo, volta_intervalo, saida, eh_folga)
@@ -101,44 +106,63 @@ app.post('/api/registros', (req, res) => {
        volta_intervalo = excluded.volta_intervalo,
        saida = excluded.saida,
        eh_folga = excluded.eh_folga`,
-    [data, entrada || null, inicio_intervalo || null, volta_intervalo || null, saida || null, eh_folga ? 1 : 0],
+    [
+      data,
+      entrada || null,
+      inicio_intervalo || null,
+      volta_intervalo || null,
+      saida || null,
+      eh_folga ? 1 : 0,
+    ],
     function (err) {
       if (err) return res.status(500).json({ error: err.message });
       res.json({ success: true });
-    }
+    },
   );
 });
 
 // Buscar histórico mensal e saldo acumulado do mês
-app.get('/api/historico', (req, res) => {
+app.get("/api/historico", (req, res) => {
   const { ano, mes } = req.query; // Ex: ano=2026, mes=09
-  const prefixo = `${ano}-${String(mes).padStart(2, '0')}%`;
+  const prefixo = `${ano}-${String(mes).padStart(2, "0")}%`;
 
-  db.get('SELECT * FROM configuracoes WHERE id = 1', (err, config) => {
+  db.get("SELECT * FROM configuracoes WHERE id = 1", (err, config) => {
     if (err) return res.status(500).json({ error: err.message });
 
-    db.all('SELECT * FROM registros WHERE data LIKE ? ORDER BY data ASC', [prefixo], (err, rows) => {
-      if (err) return res.status(500).json({ error: err.message });
+    db.all(
+      "SELECT * FROM registros WHERE data LIKE ? ORDER BY data ASC",
+      [prefixo],
+      (err, rows) => {
+        if (err) return res.status(500).json({ error: err.message });
 
-      let saldoMensalMinutos = 0;
-      const registrosComSaldo = rows.map((reg) => {
-        const saldoDia = calcularSaldoDia(reg, config);
-        saldoMensalMinutos += saldoDia;
-        return {
-          ...reg,
-          saldo_minutos: saldoDia,
-        };
-      });
+        let saldoMensalMinutos = 0;
+        const registrosComSaldo = rows.map((reg) => {
+          const saldoDia = calcularSaldoDia(reg, config);
+          saldoMensalMinutos += saldoDia;
+          return {
+            ...reg,
+            saldo_minutos: saldoDia,
+          };
+        });
 
-      res.json({
-        registros: registrosComSaldo,
-        saldo_mensal_minutos: saldoMensalMinutos,
-      });
-    });
+        res.json({
+          registros: registrosComSaldo,
+          saldo_mensal_minutos: saldoMensalMinutos,
+        });
+      },
+    );
   });
 });
 
-const PORT = 3001;
+// Servindo arquivos estáticos do Frontend (React build)
+const publicPath = path.join(__dirname, "public");
+app.use(express.static(publicPath));
+
+app.get("*", (req, res) => {
+  res.sendFile(path.join(publicPath, "index.html"));
+});
+
+const PORT = process.env.PORT || 3001;
 app.listen(PORT, () => {
-  console.log(`Servidor backend rodando em http://localhost:${PORT}`);
+  console.log(`Aplicação rodando na porta ${PORT}`);
 });
