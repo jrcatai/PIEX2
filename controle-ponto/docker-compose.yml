@@ -1,0 +1,9 @@
+services:
+  controle-ponto:
+    build: .
+    container_name: controle-ponto
+    restart: unless-stopped
+    ports:
+      - "3001:3001"
+    volumes:
+      - ./dados_sqlite:/app/data
