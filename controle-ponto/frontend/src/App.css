@@ -31,13 +31,19 @@ body {
   background: var(--bg-card);
   border: 2px solid var(--border-color);
   width: 100%;
-  max-width: 650px;
-  min-height: 440px;
+  max-width: 650px; /* altura maxima padrao inicial */
+  min-height: 520px; /* altura padrao inicial para todas as telas*/
   padding: 24px 32px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.screen-content {
+  flex: 1; /* conteúdo ocupa o espaço disponível e empurra a .bottom-nav para baixo */
+  display: flex;
+  flex-direction: column;
 }
 
 .screen-title {
