@@ -1,4 +1,4 @@
-const API_URL = "/api";
+const API_URL = import.meta.env.DEV ? "http://localhost:3001/api" : "/api"; //para continuar testando localmente no modo dev do Vite
 
 export async function getConfig() {
   const res = await fetch(`${API_URL}/config`);
