@@ -15,7 +15,7 @@ function hhmmParaMinutos(hhmm) {
 export default function Configuracao({ config, onConfigSaved }) {
   const [nomeUsuario, setNomeUsuario] = useState(config.nome_usuario || 'Trabalhador');
   const [jornada, setJornada] = useState(minutosParaHHMM(config.jornada_minutos || 480));
-  const [intervalo, setIntervalo] = useState(minutosParaHHMM(config.intervalo_minutos || 60));
+  const [intervalo, setIntervalo] = useState(minutosParaHHMM(config.intervalo_minutos ?? 60));
   const [folgasFixas, setFolgasFixas] = useState(config.dias_folga_fixos || []);
   const [folgasEspecificas, setFolgasEspecificas] = useState(config.dias_folga_especificos || []);
   const [mensagem, setMensagem] = useState('');
