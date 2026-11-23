@@ -20,7 +20,7 @@ db.serialize(() => {
   // Insere configuração padrão se não existir
   db.run(`
     INSERT OR IGNORE INTO configuracoes (id, nome_usuario, jornada_minutos, intervalo_minutos, dias_folga_fixos, dias_folga_especificos)
-    VALUES (1, 'Trabalhador', 480, 60, '[0, 6]', '[]')
+    VALUES (1, 'Trabalhador', 480, 0, '[0, 6]', '[]')
   `);
 
   // Tabela de registros diários (data no formato YYYY-MM-DD)
