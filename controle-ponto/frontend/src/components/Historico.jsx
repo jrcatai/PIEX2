@@ -119,6 +119,7 @@ export default function Historico() {
                       <td>
                         <input
                           type="time"
+                          step="60"
                           value={formEdicao.entrada || ''}
                           onChange={(e) => setFormEdicao({ ...formEdicao, entrada: e.target.value, eh_folga: 0 })}
                         />
@@ -126,6 +127,7 @@ export default function Historico() {
                       <td>
                         <input
                           type="time"
+                          step="60"
                           value={formEdicao.inicio_intervalo || ''}
                           onChange={(e) => setFormEdicao({ ...formEdicao, inicio_intervalo: e.target.value })}
                         />
@@ -133,6 +135,7 @@ export default function Historico() {
                       <td>
                         <input
                           type="time"
+                          step="60"
                           value={formEdicao.volta_intervalo || ''}
                           onChange={(e) => setFormEdicao({ ...formEdicao, volta_intervalo: e.target.value })}
                         />
@@ -140,6 +143,7 @@ export default function Historico() {
                       <td>
                         <input
                           type="time"
+                          step="60"
                           value={formEdicao.saida || ''}
                           onChange={(e) => setFormEdicao({ ...formEdicao, saida: e.target.value })}
                         />

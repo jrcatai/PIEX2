@@ -220,6 +220,7 @@ export default function Inicio({ config }) {
                         <div style={{ display: 'flex', width: '100%', padding: '0 4px' }}>
                           <input
                             type="time"
+                            step="60"
                             value={valorInput}
                             onChange={(e) => setValorInput(e.target.value)}
                             autoFocus

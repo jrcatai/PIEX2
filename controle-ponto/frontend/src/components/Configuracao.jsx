@@ -91,6 +91,7 @@ export default function Configuracao({ config, onConfigSaved }) {
           <label>Jornada:</label>
           <input 
             type="time"
+            step="60"
             style={{width: '108px'}}
             value={jornada} 
             onChange={(e) => setJornada(e.target.value)} />
@@ -101,6 +102,7 @@ export default function Configuracao({ config, onConfigSaved }) {
           <label>Intervalo:</label>
           <input 
             type="time"
+            step="60"
             style={{width: '108px'}}
             value={intervalo} 
             onChange={(e) => setIntervalo(e.target.value)} />
