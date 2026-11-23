@@ -1,0 +1,18 @@
+controle-ponto/
+├── backend/
+│   ├── package.json
+│   ├── database.js
+│   └── server.js
+└── frontend/
+    ├── package.json
+    ├── index.html
+    └── src/
+        ├── main.jsx
+        ├── App.jsx
+        ├── App.css
+        ├── services/
+        │   └── api.js
+        └── components/
+            ├── Inicio.jsx
+            ├── Historico.jsx
+            └── Configuracao.jsx
